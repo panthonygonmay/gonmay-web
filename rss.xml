@@ -6,9 +6,17 @@
     <description>Exploración de la condición humana frente al avance algorítmico.</description>
     <language>es-ES</language>
     <atom:link href="https://gonmay.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 03:10:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:41:22 GMT</lastBuildDate>
     <managingEditor>contacto@gonmay.com (P. Anthony Gonmay)</managingEditor>
     
+  <item>
+    <title><![CDATA[Democracia Erosionada por la Optimización: La Falsa Promesa del Open-Source en la IA]]></title>
+    <link>https://gonmay.com/post/381/democracia-erosionada-por-la-optimizacion-la-falsa-promesa-del-open-source-en-la-ia/</link>
+    <guid isPermaLink="true">https://gonmay.com/post/381/democracia-erosionada-por-la-optimizacion-la-falsa-promesa-del-open-source-en-la-ia/</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Cuando la producción se concentra en un puñado de proveedores de modelos, la democracia económica — la capacidad de la sociedad para decidir colectivamente cómo se distribuyen los recursos — se ve erosionada, no por la acción directa de actores políticos, sino por la lógica aparentemente neutral de ...]]></description>
+    <category><![CDATA[democracia económica, open-source, poder corporativo, IA, optimización algorítmica]]></category>
+  </item>
   <item>
     <title><![CDATA[La economía del esfuerzo sintético: cuando la ineficiencia se convierte en lujo]]></title>
     <link>https://gonmay.com/post/38/la-economia-del-esfuerzo-sintetico-cuando-la-ineficiencia-se-convierte-en-lujo/</link>
